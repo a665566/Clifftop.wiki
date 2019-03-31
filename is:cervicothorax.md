@@ -1,1 +1,0 @@
-this is the cervico-thoracic wiki for is’ orthotic framework, if it needs one
